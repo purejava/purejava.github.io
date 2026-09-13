@@ -16,10 +16,10 @@
   desc: Key Rack allows to view and edit keys, like passwords or tokens, stored by apps. It supports Flatpak secrets as well as system wide secrets.
 
 - name: EXIF Time Shift
-  provider: codeberg
+  provider: gitlab
   user: purejava
   repo: exif-time-shift
-  img: https://codeberg.org/purejava/exif-time-shift/raw/commit/2bfa48f4c69e7368fd2850439d731dcfd4b03f0e/exif-time-shift.svg
+  img: https://gitlab.com/purejava/exif-time-shift/-/raw/main/exif-time-shift.png
   desc: A desktop app to scan a directory of photos, check the Device/Camera Model, the photos were taken with, and apply a time offset to EXIF DateTimeOriginal and DateTimeDigitized for the selected Device/Camera Model using Apache Commons Imaging (lossless where possible).
 
 - name: Flatpak Update And Restart
@@ -55,7 +55,7 @@
 - name: Cryptomator as a Flatpak app
   user: flathub
   repo: org.cryptomator.Cryptomator
-  img: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Flatpak_Logo.svg/200px-Flatpak_Logo.svg.png
+  img: https://upload.wikimedia.org/wikipedia/commons/1/1a/Flatpak_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original
   desc: Made Cryptomator available on Flathub as a Flatpak app.
 
 - name: KeePassXC Cryptomator Plug-in
@@ -73,7 +73,7 @@
 - name: KDEWallet
   user: purejava
   repo: kdewallet
-  img: https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Breezeicons-apps-48-kwalletmanager.svg/768px-Breezeicons-apps-48-kwalletmanager.svg.png
+  img: https://github.com/purejava/kdewallet/raw/develop/KWallet.png
   desc: A Java library for storing secrets on linux in a KDE wallet over D-Bus.
 
 - name: plug-in website
